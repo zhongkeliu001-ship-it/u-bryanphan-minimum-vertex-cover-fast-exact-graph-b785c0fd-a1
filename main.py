@@ -1,5 +1,8 @@
 """Minimum vertex cover size for a batch of graphs (N <= 40).
 
+Exact kernel: component split, Koenig matching for bipartite parts, and
+bitset branch-and-bound (complement maximum clique) for the rest.
+
 Reads the only file in /input (<id>.in) and writes one answer per graph
 to /output/<id>.out.
 
