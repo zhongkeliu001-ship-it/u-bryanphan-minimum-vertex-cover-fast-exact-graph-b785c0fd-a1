@@ -1,5 +1,9 @@
 # Minimum Vertex Cover: Fast Exact Graph Kernel
 
+[![Minimum Vertex Cover](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
+[![Rank](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/zhongkeliu001-ship-it/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd-a1/rank.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
+[![Reward](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd/zhongkeliu001-ship-it/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd-a1/reward.svg)](https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd)
+
 Reads the batch from the only file in `/input` (`<id>.in`) and writes the
 minimum vertex cover size of each graph, one per line, to
 `/output/<id>.out`. Run as `python3 -P -s main.py` (Python 3.13,
